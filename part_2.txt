@@ -5,3 +5,5 @@ Understand how GitHub Copilot agent mode iterates over a code base to:
 Fix errors
 Refactor code
 Develop new features
+user can acess the version control
+By providing the update version of index file and context.
