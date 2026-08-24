@@ -7,3 +7,11 @@ Refactor code
 Develop new features
 user can acess the version control
 By providing the update version of index file and context.
+
+java code:
+// Save this code inside a file named Main.java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
